@@ -1,0 +1,24 @@
+# Compiled Binaries & Executables
+bin/
+build/
+*.exe
+*.out
+*.app
+BankSystem
+
+# Object & Dependency Files
+*.o
+*.obj
+*.d
+
+# Runtime Data Storage (Keeps user data private)
+data/*.txt
+!data/.gitkeep
+
+# IDE & Editor Configurations
+.vscode/
+.idea/
+*.swp
+*.sublime-project
+*.sublime-workspace
+.DS_Store
