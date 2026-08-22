@@ -16,7 +16,6 @@ bank-management-system-cpp/
 ├── data/
 │   └── .gitkeep             # Placeholder for data folder
 ├── .gitignore
-├── LICENSE
 └── README.md
 ```
 ## Key Features
